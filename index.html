@@ -24,6 +24,21 @@
 @media(max-width:900px){.nav-links{gap:16px}.nav-cta{padding:12px}.about-grid{gap:45px}.process-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{gap:35px}}
 @media(max-width:700px){.container{width:min(100% - 32px,560px)}.topline .container{justify-content:center}.topline .container span:last-child{display:none}.nav{height:70px}.menu-btn{display:block}.nav-cta{display:none}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 22px 25px;box-shadow:0 15px 20px rgba(16,29,43,.1);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid var(--line)}.hero{min-height:620px}.hero-content{padding:85px 0 75px}.hero-copy{font-size:15px}.hero-note{margin-top:50px;gap:14px 22px}.trust-grid{grid-template-columns:1fr;padding:17px 0;gap:13px}.trust-item{justify-content:flex-start}.section{padding:75px 0}.services-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.service-card{min-height:390px}.about-visual{min-height:390px}.about-photo{inset:0 32px 32px 0}.about-stamp{padding:20px;max-width:190px}.product-grid{grid-template-columns:1fr 1fr}.product{padding:20px}.cta-inner{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr 1fr;gap:35px}.footer-about{grid-column:1/-1}.form-card{padding:24px}}
 @media(max-width:440px){.product-grid,.process-grid,.form-grid,.footer-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.footer-about{grid-column:auto}.hero h1{font-size:43px}.hero-actions{align-items:flex-start;flex-direction:column}.feature-list{grid-template-columns:1fr}}
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product-showcase{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.showcase-card{background:white;border:1px solid #e2e8e1;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(16,29,43,.06);transition:transform .25s,box-shadow .25s}
+.showcase-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.showcase-photo{height:210px;position:relative;overflow:hidden;background:#dfe5df}
+.showcase-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.showcase-card:hover .showcase-photo img{transform:scale(1.06)}
+.showcase-tag{position:absolute;left:13px;top:13px;background:var(--green);color:var(--ink);font-size:9px;letter-spacing:.12em;font-weight:800;padding:7px 10px;border-radius:4px;text-transform:uppercase}
+.showcase-info{padding:19px 18px 21px}
+.showcase-info h3{font-size:17px;margin:0 0 7px}
+.showcase-info p{font-size:12px;color:var(--muted);line-height:1.65;margin:0}
+.product-note{margin:25px auto 0;max-width:760px;text-align:center;color:#6c7880;font-size:12px;line-height:1.7}
+@media(max-width:900px){.product-showcase{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:440px){.product-showcase{grid-template-columns:1fr}.showcase-photo{height:230px}}
 </style>
 </head>
 <body>
@@ -56,14 +71,13 @@
 </div></div></section>
 <section class="section products" id="products"><div class="container">
 <div class="section-head center"><div class="eyebrow">PPE categories</div><h2>The essentials for safer work.</h2><p>Explore common PPE categories. Availability, specifications and product options can be confirmed when you request a quotation.</p></div>
-<div class="product-grid">
-<div class="product"><div class="product-icon">⛑</div><h3>Head Protection</h3><p>Hard hats and head protection options for suitable work environments.</p></div>
-<div class="product"><div class="product-icon">◉</div><h3>Eye & Face Protection</h3><p>Safety eyewear, goggles and face protection essentials.</p></div>
-<div class="product"><div class="product-icon">▤</div><h3>Protective Clothing</h3><p>Workwear, high-visibility clothing and protective garments.</p></div>
-<div class="product"><div class="product-icon">◌</div><h3>Hand Protection</h3><p>Work gloves and hand protection for different tasks.</p></div>
-<div class="product"><div class="product-icon">⌁</div><h3>Foot Protection</h3><p>Safety footwear options for workplace requirements.</p></div>
-<div class="product"><div class="product-icon">≋</div><h3>Hearing & Respiratory</h3><p>Hearing protection and respiratory protection categories.</p></div>
-</div></div></section>
+<div class="product-showcase">
+<article class="showcase-card"><div class="showcase-photo"><img src="https://images.unsplash.com/photo-1662309376159-b95fb193d96b?auto=format&fit=crop&fm=jpg&q=85&w=1000" alt="Orange hard hats and high-visibility safety vests" loading="lazy"><span class="showcase-tag">Head & visibility</span></div><div class="showcase-info"><h3>Hard Hats & Safety Vests</h3><p>Head protection and high-visibility clothing for workplace safety requirements.</p></div></article>
+<article class="showcase-card"><div class="showcase-photo"><img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85" alt="Industrial worker wearing protective work clothing" loading="lazy"><span class="showcase-tag">Workwear</span></div><div class="showcase-info"><h3>Protective Workwear</h3><p>Workwear, uniforms and protective garments for teams and businesses.</p></div></article>
+<article class="showcase-card"><div class="showcase-photo"><img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85" alt="Workplace safety equipment and protective gear" loading="lazy"><span class="showcase-tag">Safety essentials</span></div><div class="showcase-info"><h3>Safety Equipment</h3><p>Explore gloves, eye and face protection, safety footwear and other PPE categories.</p></div></article>
+<article class="showcase-card"><div class="showcase-photo"><img src="https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85" alt="Laundry and textile care" loading="lazy"><span class="showcase-tag">Laundry care</span></div><div class="showcase-info"><h3>Laundry & Textile Care</h3><p>Care solutions for uniforms, workwear, linen and everyday textiles.</p></div></article>
+</div>
+<p class="product-note">Images are illustrative examples of the product and service categories. Please enquire to confirm current stock, specifications, sizes and availability.</p></div></section>
 <section class="section process"><div class="container">
 <div class="section-head"><div class="eyebrow">Simple from the start</div><h2>A straightforward way to get what you need.</h2><p>We keep the enquiry process clear, so we can understand your requirements and respond with the right next step.</p></div>
 <div class="process-grid">
