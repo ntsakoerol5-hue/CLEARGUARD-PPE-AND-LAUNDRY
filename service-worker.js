@@ -1,10 +1,11 @@
-const CACHE_NAME = "nqobile-lusito-pwa-v7";
+const CACHE_NAME = "nqobile-lusito-pwa-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./offline.html",
   "./manifest.webmanifest",
   "./assets/nls-pwa-icon.svg",
+  "./assets/nls-product-sprite.webp",
   "./assets/nqobile-app-icon-192.png",
   "./assets/nqobile-app-icon-512.png",
   "./assets/nqobile-app-icon-maskable-512.png"
