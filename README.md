@@ -1,24 +1,51 @@
-# Nqobile Lusito Services Website
+# NQOBILE LUSITO SERVICES
 
-A responsive, single-page business website for Nqobile Lusito Services.
+Responsive business website and installable PWA for PPE & safety supply, laundry and textile care.
 
-## Preview locally
+## Business contact
+- Phone / WhatsApp: 063 659 3136
+- Address: Tukakgomu Village, Stand 357
+- Website identity: NQOBILE LUSITO SERVICES
 
-Open `index.html` in a modern browser.
+## Website features
+- Responsive navigation and service information
+- PPE product catalogue with search and category filters
+- Indicative prices for six listed products
+- Quotation list that prepares a WhatsApp request
+- General enquiry form that prepares a WhatsApp message
+- Laundry booking request form with preferred date, frequency, estimated volume and location
+- PWA manifest, app icons, install prompt and offline fallback
+- Accessible skip link, keyboard focus styling and reduced-motion support
+
+## Important service limitations
+- WhatsApp forms prepare a message; the customer must press Send in WhatsApp.
+- A laundry form is a request, not a confirmed booking. Availability and pricing must be confirmed by the business.
+- Product prices are indicative and must be confirmed in a written quotation.
+- The public website does not currently process online payments.
+- The optional FastAPI backend in `backend/` must be deployed separately before enquiry storage, admin dashboards or PayFast checkout can operate. GitHub Pages hosts static files only.
 
 ## Publish with GitHub Pages
+1. Open repository Settings → Pages.
+2. Select Deploy from a branch.
+3. Select `main` and `/(root)`, then save.
+4. Wait for the Pages deployment to complete and use the URL shown in Settings → Pages.
+5. Use the exact published HTTPS URL in PWABuilder.
 
-1. Open the repository **Settings**.
-2. Select **Pages** in the sidebar.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site. The Pages URL will appear in the same settings panel.
+## PWA files
+- `manifest.webmanifest` — app name, display mode, icons and shortcuts.
+- `service-worker.js` — app-shell cache and offline fallback.
+- `offline.html` — offline information page.
+- `assets/` — business logo and PWA icons.
 
-## Before launch
+After changing PWA assets, refresh the site and allow the new service worker to activate. If an older version remains cached, clear the site's stored data in the browser and reload.
 
-- Replace the sample photography with Nqobile Lusito Services' own approved product and service photographs where available.
-- Add the official business phone number, email address, physical/service area and social links.
-- Connect the enquiry form to the official inbox or a form-processing provider. The current form is a visual preview and does not send or store submissions.
-- Confirm the exact PPE products, laundry services, operating hours and any claims before publishing.
+## Backend production checklist
+See `backend/README.md`. Before enabling customer data storage or payments:
+- Deploy the API over HTTPS.
+- Configure a persistent PostgreSQL database.
+- Set a strong JWT secret and restrict CORS to the real website origin.
+- Create an administrator on the server.
+- Configure and sandbox-test PayFast merchant credentials.
+- Add rate limiting, monitoring, backups and a published privacy notice.
 
-The site uses responsive HTML, CSS and JavaScript in `index.html` and does not require a build step.
+Never commit passwords, API secrets, merchant keys or a production `.env` file.
