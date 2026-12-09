@@ -1,10 +1,13 @@
-const CACHE_NAME = "nqobile-lusito-pwa-v2";
+const CACHE_NAME = "nqobile-lusito-pwa-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./offline.html",
   "./manifest.webmanifest",
-  "./assets/nls-pwa-icon.svg"
+  "./assets/nls-pwa-icon.svg",
+  "./assets/nqobile-app-icon-192.png",
+  "./assets/nqobile-app-icon-512.png",
+  "./assets/nqobile-app-icon-maskable-512.png"
 ];
 
 self.addEventListener("install", event => {
