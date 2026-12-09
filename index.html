@@ -33,7 +33,7 @@
 <div class="top"><div class="wrap"><span><b>NQOBILE LUSITO SERVICES</b> &nbsp; PPE & TEXTILE CARE</span><span>PROFESSIONAL SERVICE · DEPENDABLE SOLUTIONS</span></div></div>
 <header><div class="wrap nav"><a class="brand" href="#home"><img class="brandlogo" src="assets/nqobile-logo.svg" alt="Nqobile Lusito Services logo"><span>NQOBILE LUSITO<small>SERVICES</small></span></a><button class="menu" id="menu" aria-label="Open menu">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#catalogue">PPE Catalogue</a><a href="#business">For Companies</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">GET A QUOTE ↗</a></div></header>
 <main id="main-content">
-<section class="hero" id="home"><div class="wrap"><div class="kicker">Workplace essentials. Done right.</div><h1>Protection. Care.<br><span>Confidence.</span></h1><p>Professional PPE supply and dependable laundry solutions for companies, contractors, organisations and local customers. From one essential item to larger team requirements, start with a conversation.</p><div class="actions"><a class="btn" href="#catalogue">SHOP PPE & ADD TO ENQUIRY ↗</a><a class="btn" style="background:transparent;color:white;border:1px solid #ffffff66" href="#contact">DISCUSS A SERVICE</a></div><div class="hero-meta"><span><b>01</b> PPE SUPPLY</span><span><b>02</b> LAUNDRY CONTRACTS</span><span><b>03</b> BULK PROCUREMENT</span></div></div></section>
+<section class="hero" id="home"><div class="wrap"><div class="kicker">Workplace essentials. Done right.</div><h1>Protection. Care.<br><span>Confidence.</span></h1><p>Professional PPE supply and dependable laundry solutions for companies, contractors, organisations and local customers. From one essential item to larger team requirements, start with a conversation.</p><div class="actions"><a class="btn" href="#catalogue">SHOP PPE & ADD TO ENQUIRY ↗</a><a class="btn" style="background:transparent;color:white;border:1px solid #ffffff66" href="#contact">DISCUSS A SERVICE</a><button class="btn line" id="install-app" type="button" style="background:transparent;color:white;border-color:#ffffff66">INSTALL APP ↓</button></div><div class="hero-meta"><span><b>01</b> PPE SUPPLY</span><span><b>02</b> LAUNDRY CONTRACTS</span><span><b>03</b> BULK PROCUREMENT</span></div></div></section>
 <div class="trust"><div class="wrap"><div>◈ Workplace protection essentials</div><div>✳ Laundry & textile care</div><div>✓ Service for business and local customers</div></div></div>
 <section class="section" id="services"><div class="wrap"><div class="head"><div class="kicker">Our services</div><h2>One partner for essential everyday needs.</h2><p>We bring PPE sourcing and laundry care together with practical service, clear communication and quotation support.</p></div><div class="services"><article class="service" style="background-image:linear-gradient(0deg,#101d2be8,#101d2b20),url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85')"><div><div class="kicker" style="color:var(--lime)">01 / PROTECTIVE EQUIPMENT</div><h3>PPE & Safety Supply</h3><p>Safety footwear, head and hand protection, workwear, high-visibility clothing and other workplace essentials.</p><a class="btn" href="#catalogue">VIEW CATALOGUE ↗</a></div></article><article class="service" style="background-image:linear-gradient(0deg,#101d2be8,#101d2b20),url('https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=1000&q=85')"><div><div class="kicker" style="color:var(--lime)">02 / TEXTILE SERVICES</div><h3>Laundry & Textile Care</h3><p>Enquire about workwear, uniforms, linen and recurring laundry arrangements for your organisation or household.</p><a class="btn" href="#laundry">BOOK / ENQUIRE ↗</a></div></article></div></div></section>
 <section class="section about" id="about"><div class="wrap aboutgrid"><div class="aboutpic"></div><div><div class="kicker">The Nqobile Lusito standard</div><h2 style="font:800 clamp(31px,4vw,46px) Manrope;letter-spacing:-.05em;line-height:1.12">Built on service. Driven by excellence.</h2><p class="muted">Nqobile Lusito Services is focused on helping customers access essential workplace protection and reliable laundry care. We value clear communication, practical recommendations and taking each customer's requirements seriously.</p><div class="ticks"><span>Business & personal enquiries</span><span>Retail & bulk supply</span><span>Tailored service quotations</span><span>Customer-focused support</span></div><p><b>Our address:</b> Tukakgomu Village, Stand 357</p><p><b>Call / WhatsApp:</b> <a href="tel:+27636593136">063 659 3136</a></p></div></div></section>
@@ -99,6 +99,23 @@ document.getElementById('laundry-request').addEventListener('submit',e=>{
  const v=id=>document.getElementById(id).value.trim();
  const message='Hello Nqobile Lusito Services. I would like to request a laundry booking.\\nName: '+v('laundry-name')+'\\nPhone: '+v('laundry-phone')+'\\nService: '+v('laundry-type')+'\\nFrequency: '+v('laundry-frequency')+'\\nPreferred collection date: '+(v('laundry-date')||'Flexible / to be discussed')+'\\nEstimated quantity: '+(v('laundry-volume')||'To be confirmed')+'\\nCollection / delivery location: '+v('laundry-location')+'\\nAdditional requirements: '+(v('laundry-details')||'None supplied')+'\\nPlease confirm availability, collection arrangements and pricing.';
  window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(message),'_blank','noopener');
+});
+
+let deferredInstallPrompt=null;
+window.addEventListener('beforeinstallprompt',event=>{
+ event.preventDefault();
+ deferredInstallPrompt=event;
+ const installButton=document.getElementById('install-app');
+ if(installButton) installButton.textContent='INSTALL APP ↓';
+});
+document.getElementById('install-app').addEventListener('click',async()=>{
+ if(deferredInstallPrompt){
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt=null;
+ }else{
+  alert('To install on Android, open this website in Chrome, tap the three-dot menu, then choose Install app or Add to Home screen. On iPhone, tap Share, then Add to Home Screen.');
+ }
 });
 document.getElementById('menu').onclick=()=>document.getElementById('links').classList.toggle('open');document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));document.getElementById('year').textContent=new Date().getFullYear();render();
 </script>
