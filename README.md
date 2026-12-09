@@ -34,6 +34,9 @@ Responsive business website and installable PWA for PPE & safety supply, laundry
 ## Expanded PPE catalogue
 The catalogue now includes additional head protection, thermal workwear, freezer socks, reflective rainwear, helmet mesh shade, working-at-heights kit options and Dromex D59 workwear. New items are listed as quote-on-request; prices and stock are not represented as confirmed by NQOBILE LUSITO SERVICES. Supplier detail links are provided where a relevant product page was identified.
 
+## PPE product gallery
+Nine customer-supplied product photos have been cropped and optimised into `assets/nls-product-sprite.webp` and mapped to the matching catalogue listings. New items remain quote-on-request; the site does not claim supplier stock or prices are confirmed.
+
 ## PWA files
 - `manifest.webmanifest` — app name, display mode, icons and shortcuts.
 - `service-worker.js` — app-shell cache and offline fallback.
