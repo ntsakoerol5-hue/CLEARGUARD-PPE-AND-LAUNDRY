@@ -29,6 +29,12 @@
       "purpose": "any"
     },
     {
+      "src": "./assets/nqobile-app-icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
       "src": "./assets/nls-pwa-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
