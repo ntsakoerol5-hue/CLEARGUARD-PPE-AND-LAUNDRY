@@ -31,6 +31,9 @@ Responsive business website and installable PWA for PPE & safety supply, laundry
 4. Wait for the Pages deployment to complete and use the URL shown in Settings → Pages.
 5. Use the exact published HTTPS URL in PWABuilder.
 
+## Expanded PPE catalogue
+The catalogue now includes additional head protection, thermal workwear, freezer socks, reflective rainwear, helmet mesh shade, working-at-heights kit options and Dromex D59 workwear. New items are listed as quote-on-request; prices and stock are not represented as confirmed by NQOBILE LUSITO SERVICES. Supplier detail links are provided where a relevant product page was identified.
+
 ## PWA files
 - `manifest.webmanifest` — app name, display mode, icons and shortcuts.
 - `service-worker.js` — app-shell cache and offline fallback.
