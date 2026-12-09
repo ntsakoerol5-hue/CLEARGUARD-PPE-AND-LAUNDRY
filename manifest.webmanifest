@@ -42,10 +42,36 @@
     }
   ],
   "prefer_related_applications": false,
-  "related_applications": [
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "shortcuts": [
     {
-      "platform": "play",
-      "id": "za.co.nqobilelusito.services"
+      "name": "Browse PPE catalogue",
+      "short_name": "PPE Catalogue",
+      "description": "Browse products and prepare a quotation.",
+      "url": "./#catalogue",
+      "icons": [
+        {
+          "src": "./assets/nqobile-app-icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Request laundry booking",
+      "short_name": "Laundry Booking",
+      "description": "Send a laundry booking request.",
+      "url": "./#laundry-booking",
+      "icons": [
+        {
+          "src": "./assets/nqobile-app-icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }
