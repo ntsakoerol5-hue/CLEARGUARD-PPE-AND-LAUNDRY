@@ -27,11 +27,32 @@
 .booking{background:#f4f6f2}.bookinggrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:start}.booking .panel{box-shadow:var(--shadow)}.booking-note{background:#eaf2dc;border-left:4px solid var(--lime);padding:16px;border-radius:6px;font-size:12px;color:#41552a}
 @media(max-width:650px){.bookinggrid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.laundry-pricing{background:#fff}
+.laundry-pricing .price-intro{max-width:760px;margin:0 auto 34px;text-align:center;color:var(--muted)}
+.laundry-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.laundry-card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.laundry-card .laundry-photo{height:205px;overflow:hidden;background:#e8eee8}
+.laundry-card .laundry-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.laundry-card:hover .laundry-photo img{transform:scale(1.035)}
+.laundry-card .laundry-content{padding:22px;display:flex;flex:1;flex-direction:column}
+.laundry-card h3{font-size:23px;margin:0 0 5px}
+.laundry-card .sub{font-size:12px;color:var(--muted);margin:0 0 14px}
+.price-list{width:100%;border-collapse:collapse;margin:4px 0 18px}
+.price-list td{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.price-list td:last-child{text-align:right;font:800 15px Manrope;white-space:nowrap}
+.price-list tr:last-child td{border-bottom:0}
+.laundry-card .btn{margin-top:auto;width:100%}
+.laundry-tagline{display:inline-block;background:var(--lime);color:var(--ink);padding:7px 11px;border-radius:3px;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.laundry-footnote{margin:24px auto 0;max-width:850px;padding:15px 18px;background:#f1f5eb;border-left:4px solid var(--lime);border-radius:5px;color:#52652f;font-size:12px}
+@media(max-width:850px){.laundry-cards{grid-template-columns:1fr 1fr}.laundry-card:last-child{grid-column:1/-1}}
+@media(max-width:650px){.laundry-cards{grid-template-columns:1fr}.laundry-card:last-child{grid-column:auto}.laundry-card .laundry-photo{height:220px}}
+
 </style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="top"><div class="wrap"><span><b>NQOBILE LUSITO SERVICES</b> &nbsp; PPE & TEXTILE CARE</span><span>PROFESSIONAL SERVICE · DEPENDABLE SOLUTIONS</span></div></div>
-<header><div class="wrap nav"><a class="brand" href="#home"><img class="brandlogo" src="assets/nqobile-logo.svg" alt="Nqobile Lusito Services logo"><span>NQOBILE LUSITO<small>SERVICES</small></span></a><button class="menu" id="menu" type="button" aria-label="Toggle navigation menu" aria-controls="links" aria-expanded="false">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#catalogue">PPE Catalogue</a><a href="#business">For Companies</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">GET A QUOTE ↗</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><img class="brandlogo" src="assets/nqobile-logo.svg" alt="Nqobile Lusito Services logo"><span>NQOBILE LUSITO<small>SERVICES</small></span></a><button class="menu" id="menu" type="button" aria-label="Toggle navigation menu" aria-controls="links" aria-expanded="false">☰</button><nav class="links" id="links"><a href="#services">Services</a><a href="#catalogue">PPE Catalogue</a><a href="#laundry-prices">Laundry Prices</a><a href="#business">For Companies</a><a href="#delivery">Delivery</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">GET A QUOTE ↗</a></div></header>
 <main id="main-content">
 <section class="hero" id="home"><div class="wrap"><div class="kicker">Workplace essentials. Done right.</div><h1>Protection. Care.<br><span>Confidence.</span></h1><p>Professional PPE supply and dependable laundry solutions for companies, contractors, organisations and local customers. From one essential item to larger team requirements, start with a conversation.</p><div class="actions"><a class="btn" href="#catalogue">SHOP PPE & ADD TO ENQUIRY ↗</a><a class="btn" style="background:transparent;color:white;border:1px solid #ffffff66" href="#contact">DISCUSS A SERVICE</a><button class="btn line" id="install-app" type="button" style="background:transparent;color:white;border-color:#ffffff66">INSTALL APP ↓</button></div><div class="hero-meta"><span><b>01</b> PPE SUPPLY</span><span><b>02</b> LAUNDRY CONTRACTS</span><span><b>03</b> BULK PROCUREMENT</span></div></div></section>
 <div class="trust"><div class="wrap"><div>◈ Workplace protection essentials</div><div>✳ Laundry & textile care</div><div>✓ Service for business and local customers</div></div></div>
@@ -46,6 +67,41 @@
 <section class="section procure" id="business"><div class="wrap procgrid"><div class="head"><div class="kicker" style="color:var(--lime)">Company procurement</div><h2>Make your next supply enquiry easier.</h2><p>We welcome enquiries from businesses, contractors, schools, institutions and organisations. Share your specifications and purchasing requirements so we can prepare a suitable quotation.</p><a class="btn" href="#contact">SUBMIT COMPANY ENQUIRY ↗</a></div><div class="procpoints"><div><b>Bulk PPE supply</b>Team quantities, sizes and product specifications.</div><div><b>Formal quotations</b>Enquiries for procurement and purchasing review.</div><div><b>Purchase orders</b>Discuss your organisation's order process.</div><div><b>Recurring requirements</b>Discuss repeat supply and service arrangements.</div><div><b>Workwear programmes</b>Uniform and protective clothing enquiries.</div><div><b>Service contracts</b>Explore recurring laundry requirements.</div></div></div></section>
 <section class="section" id="laundry"><div class="wrap"><div class="head"><div class="kicker">Laundry contracts & bookings</div><h2>Consistent care for uniforms, linen and textiles.</h2><p>Ask about one-off laundry needs or recurring arrangements for your business, team or household. Service scope and pricing are confirmed after discussing fabric types, volumes and collection arrangements.</p></div><div class="deliverygrid"><article class="deliverycard"><h3>Workwear & uniforms</h3><p>Enquire about regular cleaning for staff uniforms and work clothing.</p></article><article class="deliverycard"><h3>Linen & textiles</h3><p>Discuss linen, towels and other everyday textile-care requirements.</p></article><article class="deliverycard"><h3>Recurring contracts</h3><p>Request a tailored weekly, fortnightly or monthly service discussion.</p></article></div><div class="actions"><a class="btn" href="#contact" onclick="document.getElementById('service').value='Laundry contract / booking'">REQUEST LAUNDRY BOOKING ↗</a></div></div></section>
 
+
+<section class="section laundry-pricing" id="laundry-prices">
+ <div class="wrap">
+  <div class="head center">
+   <div class="laundry-tagline">Fresh, Clean, Like New!</div>
+   <h2>Professional Blanket & Laundry Washing Service</h2>
+   <p class="price-intro">Give your bedding and everyday laundry the care it deserves. Choose a category below and request a booking directly through WhatsApp.</p>
+  </div>
+  <div class="laundry-cards">
+   <article class="laundry-card">
+    <div class="laundry-photo"><img src="https://supremequilts.com.au/cdn/shop/articles/How_Often_Should_I_wash_my_Goose_Down_Blanket_3bd83b3e-0e92-4dad-889b-afce38818439.jpg?v=1780377396" alt="Fresh white duvet being handled in a professional laundry" loading="lazy"></div>
+    <div class="laundry-content"><div class="kicker">Bedding care</div><h3>Duvets</h3><p class="sub">Professional washing for your duvet, by size.</p>
+     <table class="price-list" aria-label="Duvet washing prices"><tr><td>Single</td><td>R120</td></tr><tr><td>Double</td><td>R140</td></tr><tr><td>Queen</td><td>R160</td></tr><tr><td>King</td><td>R180</td></tr></table>
+     <a class="btn" href="https://wa.me/27636593136?text=Hello%20Nqobile%20Lusito%20Services%2C%20I%20would%20like%20to%20book%20duvet%20washing." target="_blank" rel="noopener">BOOK DUVET WASHING ↗</a>
+    </div>
+   </article>
+   <article class="laundry-card">
+    <div class="laundry-photo"><img src="https://www.gencogluhaliyikama.com/img/yorgan-battaniye.jpg" alt="Freshly washed and neatly folded blankets" loading="lazy"></div>
+    <div class="laundry-content"><div class="kicker">Bedding care</div><h3>Blankets</h3><p class="sub">Freshen up your blankets with size-based pricing.</p>
+     <table class="price-list" aria-label="Blanket washing prices"><tr><td>Single</td><td>R90</td></tr><tr><td>Double</td><td>R110</td></tr><tr><td>Queen</td><td>R130</td></tr><tr><td>King</td><td>R150</td></tr></table>
+     <a class="btn" href="https://wa.me/27636593136?text=Hello%20Nqobile%20Lusito%20Services%2C%20I%20would%20like%20to%20book%20blanket%20washing." target="_blank" rel="noopener">BOOK BLANKET WASHING ↗</a>
+    </div>
+   </article>
+   <article class="laundry-card">
+    <div class="laundry-photo"><img src="https://0nline.uk/noticed/article/why-bedding-and-towels-benefit-from-professional-laundry-care.webp" alt="Freshly laundered towels folded neatly in a laundry facility" loading="lazy"></div>
+    <div class="laundry-content"><div class="kicker">Everyday care</div><h3>Everyday Laundry</h3><p class="sub">Choose the laundry load size that suits your needs.</p>
+     <table class="price-list" aria-label="Everyday laundry prices"><tr><td>Small</td><td>R140</td></tr><tr><td>Medium</td><td>R210</td></tr><tr><td>Large</td><td>R270</td></tr><tr><td>Extra Large</td><td>R340</td></tr></table>
+     <a class="btn" href="https://wa.me/27636593136?text=Hello%20Nqobile%20Lusito%20Services%2C%20I%20would%20like%20to%20book%20everyday%20laundry." target="_blank" rel="noopener">BOOK EVERYDAY LAUNDRY ↗</a>
+    </div>
+   </article>
+  </div>
+  <div class="laundry-footnote"><b>Pricing note:</b> Prices are shown in South African rand (ZAR). Duvet and blanket prices are per item. Everyday laundry prices are per load size. Please confirm what each load size includes, turnaround time, and any collection or delivery charges when booking.</div>
+ </div>
+</section>
+
 <section class="section booking" id="laundry-booking"><div class="wrap bookinggrid">
 <div><div class="kicker">Laundry booking request</div><h2 style="font:800 clamp(31px,4vw,46px) Manrope;letter-spacing:-.05em;line-height:1.12">Plan your laundry service.</h2>
 <p class="muted">Send your service requirements, preferred collection date and estimated volume. Our team will confirm availability, service scope and pricing before anything is booked.</p>
@@ -54,7 +110,8 @@
 <form class="panel" id="laundry-request"><h3>Request a laundry booking</h3><div class="fields">
 <div class="field"><label for="laundry-name">FULL NAME *</label><input id="laundry-name" name="name" autocomplete="name" required></div>
 <div class="field"><label for="laundry-phone">PHONE NUMBER *</label><input id="laundry-phone" name="phone" type="tel" autocomplete="tel" required></div>
-<div class="field"><label for="laundry-type">SERVICE TYPE *</label><select id="laundry-type" required><option value="">Choose service</option><option>Workwear / uniforms</option><option>Linen and towels</option><option>Household laundry</option><option>Other textile care</option></select></div>
+<div class="field"><label for="laundry-type">SERVICE CATEGORY *</label><select id="laundry-type" required><option value="">Choose service</option><option>Duvets</option><option>Blankets</option><option>Everyday Laundry</option><option>Workwear / uniforms</option><option>Linen and towels</option><option>Other textile care</option></select></div>
+<div class="field"><label for="laundry-size">SIZE / LOAD *</label><select id="laundry-size" required><option value="">Choose size / load</option><option>Single</option><option>Double</option><option>Queen</option><option>King</option></select></div>
 <div class="field"><label for="laundry-frequency">FREQUENCY *</label><select id="laundry-frequency" required><option value="">Choose frequency</option><option>Once-off</option><option>Weekly</option><option>Fortnightly</option><option>Monthly</option><option>To be discussed</option></select></div>
 <div class="field"><label for="laundry-date">PREFERRED COLLECTION DATE</label><input id="laundry-date" type="date"></div>
 <div class="field"><label for="laundry-volume">ESTIMATED QUANTITY</label><input id="laundry-volume" placeholder="e.g. 20 uniforms / 3 bags"></div>
@@ -104,10 +161,20 @@ document.getElementById('search').addEventListener('input',render);document.getE
 document.getElementById('sendquote').onclick=()=>{if(!cart.length){alert('Please add at least one product to your quotation list.');return}const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return '- '+p.name+' | Qty: '+x.qty+' | '+(p.price===null?'Price requested':money(p.price*x.qty))}).join('\n');const total=cart.reduce((s,x)=>s+(products.find(y=>y.id===x.id).price||0)*x.qty,0);const msg='Hello Nqobile Lusito Services. Please prepare a quotation for these items:\n'+lines+'\nIndicative priced items total: '+money(total)+'\nPlease confirm stock, sizes, delivery and any bulk pricing.\nCustomer / company name:\nDelivery location:';window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank','noopener')};
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const val=id=>document.getElementById(id).value.trim();const msg='Hello Nqobile Lusito Services. I would like to make an enquiry.\nName: '+val('name')+'\nPhone: '+val('phone')+'\nCompany: '+(val('company')||'Individual customer')+'\nEmail: '+val('email')+'\nEnquiry: '+val('service')+'\nDetails: '+val('message');window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank','noopener')});
 
+const laundryType=document.getElementById('laundry-type');
+const laundrySize=document.getElementById('laundry-size');
+function updateLaundrySizes(){
+ const type=laundryType.value;
+ const choices=type==='Duvets'||type==='Blankets'?['Single','Double','Queen','King']:type==='Everyday Laundry'?['Small','Medium','Large','Extra Large']:['Small','Medium','Large','Extra Large','To be discussed'];
+ laundrySize.innerHTML='<option value="">Choose size / load</option>'+choices.map(x=>'<option>'+x+'</option>').join('');
+}
+laundryType.addEventListener('change',updateLaundrySizes);
 document.getElementById('laundry-request').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
- const message='Hello Nqobile Lusito Services. I would like to request a laundry booking.\\nName: '+v('laundry-name')+'\\nPhone: '+v('laundry-phone')+'\\nService: '+v('laundry-type')+'\\nFrequency: '+v('laundry-frequency')+'\\nPreferred collection date: '+(v('laundry-date')||'Flexible / to be discussed')+'\\nEstimated quantity: '+(v('laundry-volume')||'To be confirmed')+'\\nCollection / delivery location: '+v('laundry-location')+'\\nAdditional requirements: '+(v('laundry-details')||'None supplied')+'\\nPlease confirm availability, collection arrangements and pricing.';
+ const priceTable={'Duvets':{'Single':'R120','Double':'R140','Queen':'R160','King':'R180'},'Blankets':{'Single':'R90','Double':'R110','Queen':'R130','King':'R150'},'Everyday Laundry':{'Small':'R140','Medium':'R210','Large':'R270','Extra Large':'R340'}};
+ const selectedPrice=(priceTable[v('laundry-type')]||{})[v('laundry-size')]||'To be confirmed';
+ const message='Hello Nqobile Lusito Services. I would like to request a laundry booking.\\nName: '+v('laundry-name')+'\\nPhone: '+v('laundry-phone')+'\\nService: '+v('laundry-type')+'\\nSize / load: '+v('laundry-size')+'\\nAdvertised price: '+selectedPrice+'\\nFrequency: '+v('laundry-frequency')+'\\nPreferred collection date: '+(v('laundry-date')||'Flexible / to be discussed')+'\\nEstimated quantity: '+(v('laundry-volume')||'To be confirmed')+'\\nCollection / delivery location: '+v('laundry-location')+'\\nAdditional requirements: '+(v('laundry-details')||'None supplied')+'\\nPlease confirm availability, turnaround time and any collection or delivery charges.';
  window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(message),'_blank','noopener');
 });
 
