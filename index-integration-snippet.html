@@ -1,0 +1,16 @@
+<!-- Add inside the existing <head> section of index.html -->
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#17366F">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="./assets/nqobile-app-icon-192.png">
+
+<!-- Add immediately before the closing </body> tag -->
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./service-worker.js")
+        .catch(error => console.error("Service worker registration failed:", error));
+    });
+  }
+</script>
