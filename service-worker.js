@@ -1,4 +1,4 @@
-const CACHE_NAME = "nqobile-lusito-pwa-v13";
+const CACHE_NAME = "nqobile-lusito-pwa-v14";
 const APP_SHELL = [
   "./",
   "./index.html",
