@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d2b">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/nls-pwa-icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/nls-pwa-icon.svg"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nqobile Lusito">
 <meta name="description" content="Nqobile Lusito Services supplies PPE and provides laundry and textile care for companies and local customers. Request retail or bulk quotations.">
 <title>Nqobile Lusito Services (Pty) Ltd | PPE Supply & Laundry Care</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,4 +62,15 @@ document.getElementById('search').addEventListener('input',render);document.getE
 document.getElementById('sendquote').onclick=()=>{if(!cart.length){alert('Please add at least one product to your quotation list.');return}const lines=cart.map(x=>{const p=products.find(y=>y.id===x.id);return '- '+p.name+' | Qty: '+x.qty+' | '+(p.price===null?'Price requested':money(p.price*x.qty))}).join('\n');const total=cart.reduce((s,x)=>s+(products.find(y=>y.id===x.id).price||0)*x.qty,0);const msg='Hello Nqobile Lusito Services. Please prepare a quotation for these items:\n'+lines+'\nIndicative priced items total: '+money(total)+'\nPlease confirm stock, sizes, delivery and any bulk pricing.\nCustomer / company name:\nDelivery location:';window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank','noopener')};
 document.getElementById('enquiry').addEventListener('submit',e=>{e.preventDefault();const val=id=>document.getElementById(id).value.trim();const msg='Hello Nqobile Lusito Services. I would like to make an enquiry.\nName: '+val('name')+'\nPhone: '+val('phone')+'\nCompany: '+(val('company')||'Individual customer')+'\nEmail: '+val('email')+'\nEnquiry: '+val('service')+'\nDetails: '+val('message');window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank','noopener')});
 document.getElementById('menu').onclick=()=>document.getElementById('links').classList.toggle('open');document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));document.getElementById('year').textContent=new Date().getFullYear();render();
-</script></body></html>
+</script>
+<script>
+// Register the PWA service worker from the website root.
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./service-worker.js", { scope: "./" })
+      .then(function (registration) { console.info("NQOBILE LUSITO PWA ready:", registration.scope); })
+      .catch(function (error) { console.error("PWA service worker registration failed:", error); });
+  });
+}
+</script>
+</body></html>
